@@ -1,7 +1,7 @@
 # Đăng YouTube Tập 1
 
 **Tiêu đề (chọn 1):**
-1. Vì sao người Việt gọi nhau là "đồng bào"? | Lạc Long Quân – Âu Cơ | Sử Việt tập 1
+1. Vì sao người Việt gọi nhau là "đồng bào"? | Sử Việt tập 1
 2. Bọc trăm trứng: truyền thuyết hay sử sách ghi? | Sử Việt tập 1
 3. "Đồng bào" nghĩa là gì? Chuyện Con Rồng Cháu Tiên kể lại | Sử Việt tập 1
 
@@ -36,4 +36,4 @@ Vì sao người Việt gọi nhau là "đồng bào"? Tập 1 của Sử Việt
 ```
 (Chỉnh lại mốc mục lục theo bản dựng thật.)
 
-**Cài đặt khi đăng:** khán giả "made for kids" theo lựa chọn của bạn (xem rủi ro trong tài liệu kế hoạch); ngôn ngữ Tiếng Việt; tải phụ đề `phu-de.srt`; danh sách phát "Mùa 1: Thời dựng nước".
+**Cài đặt khi đăng:** khán giả: `TBD`, chờ bạn chốt người lớn/gia đình hay trẻ em dưới 13 tuổi; nếu chọn "made for kids" thì bình luận bị tắt, nên bỏ câu hỏi cuối video; ngôn ngữ Tiếng Việt; tải phụ đề `phu-de.srt`; danh sách phát "Mùa 1: Thời dựng nước".

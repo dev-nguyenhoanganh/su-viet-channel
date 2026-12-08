@@ -36,7 +36,7 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 
 `[S08]` Ở vùng núi cao phương Bắc, có nàng Âu Cơ. Truyền thuyết kể nàng thuộc dòng giống Tiên, xinh đẹp, nghe nói vùng đất phương Nam có nhiều hoa thơm cỏ lạ nên tìm đến.
 
-`[S09]` Lạc Long Quân và Âu Cơ gặp nhau. Một người từ biển, một người từ núi. Hai người đem lòng yêu nhau, rồi kết thành vợ chồng, sống ở cung điện trên cạn.
+`[S09]` Lạc Long Quân và Âu Cơ gặp nhau. Một người từ biển, một người từ núi. Hai người đem lòng yêu nhau, rồi kết thành vợ chồng, cùng sống trên cạn.
 
 ### Hồi 2: Bọc trăm trứng
 `[S10]` Ít lâu sau, Âu Cơ có mang. Đến ngày sinh, nàng không sinh ra một đứa trẻ. Nàng sinh ra một cái bọc.
@@ -52,9 +52,9 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 
 *"Chàng ơi, sao chàng bỏ mẹ con thiếp mà đi, không cùng thiếp nuôi các con?"*
 
-`[S15]` Lạc Long Quân trở về, và nói một câu mà người Việt nhắc đến tận hôm nay:
+`[S15]` Lạc Long Quân trở về. Truyền thuyết kể ông nói với nàng, đại ý thế này:
 
-*"Ta là giống Rồng, quen ở nước. Nàng là giống Tiên, quen ở non. Ở với nhau lâu thật khó. Nay ta đem năm mươi con xuống biển, nàng đem năm mươi con lên núi, chia nhau cai quản các nơi. Có việc gì thì báo cho nhau, đừng quên lời hẹn."*
+*Ta là giống Rồng, quen ở nước. Nàng là giống Tiên, quen ở non. Ở với nhau lâu thật khó. Nay ta đem năm mươi con xuống biển, nàng đem năm mươi con lên núi, chia nhau cai quản các nơi. Có việc gì thì báo cho nhau, đừng quên lời hẹn.*
 
 `[S16]` Thế là trăm người con chia làm đôi. Năm mươi người theo mẹ lên núi. Năm mươi người theo cha xuống phương Nam, về gần biển.
 
@@ -98,7 +98,7 @@ Còn quê bạn, có truyện nào về nguồn cội không? Kể mình nghe d�
 `[S27]` *(Màn hình cuối: nhãn AI, nút đăng ký, gợi ý tập sau.)*
 
 ---
-**Số chữ lời dẫn:** khoảng 1.050 chữ. Đọc chậm rãi khoảng 6:30–7:15. Bấm giờ thật rồi cắt/thêm ở phần 3.
+**Số chữ lời dẫn:** khoảng 1083 chữ (đếm lời dẫn thuần, đã bỏ mã cảnh và tiêu đề; chưa tính tên narrator). Đọc chậm rãi khoảng 6:30–7:15. Bấm giờ thật rồi cắt/thêm ở phần 3.
 
 **Prompt phản biện cho ChatGPT Go (bước 1.3):**
 ```

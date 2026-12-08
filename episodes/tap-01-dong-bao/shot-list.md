@@ -1,4 +1,6 @@
 # Shot list Tập 1: "Đồng bào"
+`{ERA}` cho tập này: `Hung King era, Van Lang (Dong Son culture)`.
+
 Cách dùng: mỗi prompt dán vào Gemini (Nano Banana), **thêm hậu tố prompt chung** trong `docs/series-bible.md`, và đính kèm model sheet nhân vật nếu cảnh có nhân vật. Lưu file đúng tên `S##.png` vào `assets/scenes/`.
 
 Loại: **A** = ảnh tĩnh + Ken Burns (zoom/pan chậm); **M** = cảnh động AI (Gemini Omni Flash/Flow, chỉ 4 cảnh); **N** = narrator chibi trên nền; **G** = đồ hoạ chữ/bản đồ (dựng trong CapCut/Remotion).
@@ -33,6 +35,6 @@ Loại: **A** = ảnh tĩnh + Ken Burns (zoom/pan chậm); **M** = cảnh độn
 | S26 | Kết | N + A | Narrator cười, góc phải hiện ảnh bánh chưng teaser | Square banh chung wrapped in dong leaves tied with bamboo strings on a Tet table |
 | S27 | Kết | G | End screen: "Hình minh hoạ được tạo bằng AI", nút đăng ký, tập sau | (Đồ hoạ) |
 
-**Tổng:** 19 ảnh AI tĩnh + 4 cảnh động (S02, S06, S11, S16) + 5 đồ hoạ. Nếu hết hạn mức cảnh động: thay bằng ảnh tĩnh + Ken Burns, video vẫn ổn.
+**Tổng: 27 cảnh** = 16 cảnh ảnh AI (A) + 3 cảnh ghép có ảnh AI (S04, S18, S26), tức 19 ảnh AI tĩnh; 4 cảnh động (S02, S06, S11, S16); 4 cảnh đồ hoạ thuần (S01, S19, S21, S27). Nếu hết hạn mức cảnh động: thay bằng ảnh tĩnh + Ken Burns, video vẫn ổn.
 
 **Thumbnail (gợi ý):** narrator chibi ngạc nhiên bên trái + bọc trứng phát sáng bên phải, chữ lớn "ĐỒNG BÀO = ?" (tối đa 3 từ).
