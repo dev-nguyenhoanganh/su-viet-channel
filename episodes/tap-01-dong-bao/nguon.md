@@ -17,8 +17,8 @@ Các link dưới được truy cập ngày 1/12/2026 (tài liệu kế hoạch 
 | Chi tiết trong kịch bản | Nguồn | Đã kiểm |
 |---|---|---|
 | Kinh Dương Vương lấy con gái Động Đình Quân (Long Nữ), sinh Sùng Lãm = Lạc Long Quân | LNCQ, truyện Hồng Bàng thị; Toàn thư Ngoại kỷ q.1 | ☐ |
-| Lạc Long Quân diệt yêu quái, dạy dân; teaser "dấu vết giữa Hà Nội" = cáo chín đuôi, Hồ Tây (đầm Xác Cáo) | LNCQ, truyện Hồ tinh; [VietNamNet](https://vietnamnet.vn/bi-an-cao-chin-duoi-o-ho-tay-53232.html) | ☐ |
-| Âu Cơ thuộc dòng Tiên, ở vùng núi | LNCQ, truyện Hồng Bàng thị (chi tiết "tìm đến vì hoa thơm cỏ lạ" đã bỏ khỏi lời dẫn, `UNVERIFIED`) | ☐ |
+| Lạc Long Quân diệt yêu quái, dạy dân trồng trọt, ăn ở; teaser "dấu vết giữa Hà Nội" = cáo chín đuôi, Hồ Tây (đầm Xác Cáo) | LNCQ, truyện Hồ tinh; [VietNamNet](https://vietnamnet.vn/bi-an-cao-chin-duoi-o-ho-tay-53232.html) | ☐ |
+| Âu Cơ thuộc dòng Tiên, ở vùng núi; gặp Lạc Long Quân (người từ biển), kết thành vợ chồng, sống trên cạn | LNCQ, truyện Hồng Bàng thị (chi tiết "tìm đến vì hoa thơm cỏ lạ" đã bỏ khỏi lời dẫn, `UNVERIFIED`) | ☐ |
 | Lạc Long Quân quen sống dưới nước, thường ở thủy phủ, lên cạn khi dân cần | LNCQ, truyện Hồng Bàng thị | ☐ |
 | Lời trách của Âu Cơ khi chồng về thủy cung (kịch bản ghi "đại ý") | LNCQ, truyện Hồng Bàng thị | ☐ |
 | Bọc nở sau bảy ngày; trăm trứng nở trăm con trai; không cần bú mớm, lớn nhanh | LNCQ, truyện Hồng Bàng thị | ☐ |
@@ -34,6 +34,7 @@ Các link dưới được truy cập ngày 1/12/2026 (tài liệu kế hoạch 
 | Chi tiết trong kịch bản | Nguồn | Đã kiểm |
 |---|---|---|
 | "Đồng bào" gốc Hán, nghĩa cùng một bọc | [SGGP: Đồng bào là gì?](https://www.sggp.org.vn/dong-bao-la-gi-post106708.html); [Nhân Dân](https://nhandan.vn/tinh-dan-toc-nghia-dong-bao-post958484.html) | ☐ |
+| Cụm từ "con Rồng cháu Tiên" gắn với truyền thuyết này | [Nhân Dân](https://nhandan.vn/tinh-dan-toc-nghia-dong-bao-post958484.html); [SGGP](https://www.sggp.org.vn/dong-bao-la-gi-post106708.html) | ☐ |
 | Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ, UNESCO ghi danh 2012 | [UNESCO](https://ich.unesco.org/en/RL/worship-of-hung-kings-in-phu-th-00735) | ☐ |
 | Giỗ Tổ ngày 10 tháng 3 âm lịch | [UNESCO](https://ich.unesco.org/en/RL/worship-of-hung-kings-in-phu-th-00735) (mô tả lễ hội Đền Hùng); kiểm lại trong hồ sơ | ☐ |
 

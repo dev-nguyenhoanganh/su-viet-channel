@@ -13,10 +13,10 @@ Vì sao người Việt gọi nhau là "đồng bào"? Tập 1 của Sử Việt
 0:00 Đồng bào nghĩa là gì?
 0:30 Thời Hồng Bàng
 1:15 Rồng gặp Tiên
-2:20 Bọc trăm trứng
-3:10 Năm mươi con lên núi, năm mươi con xuống biển
+TBD Bọc trăm trứng
+TBD Năm mươi con lên núi, năm mươi con xuống biển
 4:30 Sử sách chép gì?
-5:10 Trống đồng Đông Sơn
+TBD Trống đồng Đông Sơn
 5:45 Còn lại gì hôm nay
 6:30 Tập sau
 
@@ -34,6 +34,6 @@ Vì sao người Việt gọi nhau là "đồng bào"? Tập 1 của Sử Việt
 
 #SuViet #LichSuVietNam #ConRongChauTien #LacLongQuanAuCo #TruyenThuyetVietNam
 ```
-(Chỉnh lại mốc mục lục theo bản dựng thật.)
+(Mốc 0:00, 0:30, 1:15, 4:30, 5:45, 6:30 theo khung kịch bản; mốc `TBD` điền theo bản dựng thật. Chỉnh lại toàn bộ sau Day 3.)
 
 **Cài đặt khi đăng:** khán giả: `TBD`, chờ bạn chốt người lớn/gia đình hay trẻ em dưới 13 tuổi; nếu chọn "made for kids" thì bình luận bị tắt, nên bỏ câu hỏi cuối video; ngôn ngữ Tiếng Việt; tải phụ đề `phu-de.srt`; danh sách phát "Mùa 1: Thời dựng nước".
