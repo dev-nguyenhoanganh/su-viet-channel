@@ -2,7 +2,7 @@
 
 Tài liệu gốc ước lượng 2 tuần/tập. Để rút còn 3 ngày, ta (1) dùng chung khung 6 phần và series bible, (2) Claude làm sẵn kịch bản + shot list + prompt từ Day 1, (3) giới hạn cảnh động AI ở 3–4 cảnh "đinh", còn lại là ảnh tĩnh có chuyển động Ken Burns, (4) narrator kiểu PNGtuber chỉ xuất hiện ở 3 điểm.
 
-Ước lượng thời gian của bạn: Day 1 ~1,5 giờ, Day 2 ~3 giờ, Day 3 ~3 giờ.
+Ước lượng thời gian của bạn (ước đoán của Claude, chỉnh sau tập đầu): Day 1 ~1,5 giờ, Day 2 ~3 giờ, Day 3 ~3 giờ.
 
 ## Day 1: Tiền kỳ (kịch bản đã khoá)
 | # | Việc | Ai làm | Đầu ra |
@@ -21,7 +21,7 @@ Tài liệu gốc ước lượng 2 tuần/tập. Để rút còn 3 ngày, ta (1
 |---|---|---|---|
 | 2.1 | Thu giọng toàn bộ kịch bản, lọc ồn + cân âm lượng trong Audacity | Bạn | `voice.wav` |
 | 2.2 | Tạo ảnh cảnh theo `shot-list.md` (Gemini Nano Banana, dự phòng ChatGPT Go) | Bạn | `assets/scenes/*.png` |
-| 2.3 | Tạo 3–4 cảnh động (Gemini Omni Flash / Flow) | Bạn | `assets/motion/*.mp4` |
+| 2.3 | Tạo 3–4 cảnh động (Gemini Omni trong Gemini app hoặc Flow) | Bạn | `assets/motion/*.mp4` |
 | 2.4 | Phụ đề: Whisper trong Subtitle Edit lấy mốc thời gian, dán chữ từ kịch bản | Bạn | `phu-de.srt` |
 | 2.5 | Claude/ChatGPT soi ảnh: lệch thời đại, lệch nhân vật | Bạn gửi ảnh, AI soi | Danh sách ảnh làm lại |
 
@@ -43,4 +43,5 @@ Tên và hạn mức gói thay đổi thường xuyên. Các nguồn dưới đ�
 - Gói Google AI Plus tại Việt Nam (Gemini, Flow, Gemini Notebook): https://gemini.google/vn/subscriptions/?hl=vi
 - Gemini Omni (cảnh động): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/
 - NotebookLM đổi tên thành Gemini Notebook: https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/
+- Subtitle Edit có tích hợp Whisper (speech to text): https://www.nikse.dk/subtitleedit/help#speech-to-text. `TBD`: kiểm lại link khi cài.
 - "Nano Banana" là tên gọi công cụ tạo ảnh trong Gemini app, lấy theo tài liệu kế hoạch kênh. `TBD`: chưa có link chính thức.

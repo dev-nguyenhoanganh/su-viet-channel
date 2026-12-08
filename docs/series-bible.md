@@ -43,6 +43,8 @@ Soft 2D storybook illustration, gentle linework, palette of terracotta, jade gre
 **Tránh:** áo dài hiện đại, cung điện/mũ áo triều đại sau, giáp kiểu phim cổ trang Trung Quốc.
 
 ## Thẻ nhân vật
+> Ngoại hình, bảng màu và đạo cụ dưới đây là **quy ước minh hoạ** để giữ nhân vật nhất quán, không phải khẳng định lịch sử. Không đưa vào `nguon.md` hay lời dẫn như chi tiết sử.
+
 | Nhân vật | Ngoại hình | Bảng màu | Đạo cụ cố định |
 |---|---|---|---|
 | Lạc Long Quân | Nam trẻ, khoẻ, tóc dài buộc, hoạ tiết vảy và sóng nước trên khố/vai | Xanh biển, xanh lục, ánh đồng | Vòng tay đồng hình sóng |
