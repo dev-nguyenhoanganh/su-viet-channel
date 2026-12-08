@@ -65,7 +65,7 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 ## 4. Sử sách và hiện vật (4:30–5:45)
 `[N:ngạc nhiên]` Khoan đã. Một trăm quả trứng, chuyện này có thật không?
 
-`[S18]` Câu chuyện được chép trong *Lĩnh Nam chích quái*, một tập truyện dân gian được các nho sĩ chép lại và hiệu đính vào khoảng thế kỷ 14–15. Rồi nó đi vào bộ sử *Đại Việt sử ký toàn thư*, do sử gia Ngô Sĩ Liên dâng vua năm 1479.
+`[S18]` Câu chuyện được chép trong *Lĩnh Nam chích quái*, một tập truyện dân gian được các nho sĩ thời trung đại chép lại và hiệu đính. Rồi nó đi vào bộ sử *Đại Việt sử ký toàn thư*, do sử gia Ngô Sĩ Liên dâng vua năm 1479.
 
 `[S19]` Thú vị là ngay trong bộ sử ấy, người chép ghi Lạc Long Quân lấy con gái Đế Lai, tên là Âu Cơ, "sinh trăm con trai". Rồi chú thêm một dòng nhỏ: dân gian truyền là sinh trăm trứng.
 
