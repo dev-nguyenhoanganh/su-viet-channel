@@ -1,0 +1,72 @@
+
+name: Tài liệu (docs)
+description: Thêm, cập nhật hoặc sửa tài liệu, ghi chú kiến thức
+title: "[Docs]: "
+labels:
+  - documentation
+  - triage
+assignees:
+  - dev-nguyenhoanganh
+
+body:
+  # Giới thiệu
+  - type: markdown
+    attributes:
+      value: |
+        Dùng template này cho thay đổi tài liệu: README, quy trình, series bible trong `docs/`...
+
+  # Nội dung
+  - type: dropdown
+    id: doc-type
+    attributes:
+      label: Loại thay đổi
+      options:
+        - Thêm tài liệu mới
+        - Cập nhật tài liệu hiện có
+        - Sửa nội dung sai hoặc lỗi thời
+        - Sửa link hoặc định dạng
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Vị trí tài liệu
+      description: File hoặc thư mục liên quan.
+      placeholder: "Ví dụ: docs/quy-trinh-3-ngay.md"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả
+      description: Cần thêm hoặc thay đổi nội dung gì, và vì sao?
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Nguồn tham khảo
+      description: |
+        Link tài liệu chính thức hoặc tài liệu học được cung cấp, kèm ngày truy cập.
+        Nội dung chưa có nguồn xác nhận cần được đánh dấu `UNVERIFIED` hoặc `TBD`.
+      placeholder: "- https://... (truy cập 2026-12-08)"
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Các tiêu chí kiểm tra được để xác nhận tài liệu đã hoàn thành.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  # Thông tin bổ sung
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Thông tin bổ sung
+      description: Ảnh chụp màn hình, link liên quan hoặc thông tin khác.
+

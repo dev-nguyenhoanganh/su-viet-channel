@@ -1,0 +1,59 @@
+name: Tập mới (feat)
+description: Một ngày sản xuất của một tập video (Day 1 / Day 2 / Day 3)
+title: "[Tập XX][Day N] "
+labels:
+  - episode
+assignees:
+  - dev-nguyenhoanganh
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mỗi tập có 3 issue (Day 1 tiền kỳ, Day 2 sản xuất, Day 3 hậu kỳ + đăng), cùng một milestone "Tập XX: ...".
+        Quy trình chi tiết: `docs/quy-trinh-3-ngay.md`.
+
+  - type: dropdown
+    id: day
+    attributes:
+      label: Ngày
+      options:
+        - Day 1 - Tiền kỳ (kịch bản, nguồn, shot list)
+        - Day 2 - Sản xuất (giọng, ảnh, cảnh động, phụ đề)
+        - Day 3 - Hậu kỳ và đăng
+    validations:
+      required: true
+
+  - type: input
+    id: episode
+    attributes:
+      label: Tập và chủ đề
+      placeholder: "Tập 02: Bánh chưng, bánh giầy"
+    validations:
+      required: true
+
+  - type: input
+    id: question
+    attributes:
+      label: Câu hỏi mở đầu
+      placeholder: "Vì sao mâm cỗ Tết phải có bánh chưng?"
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Việc
+      description: Copy bảng việc của ngày tương ứng trong `docs/quy-trinh-3-ngay.md`, ghi rõ ai làm.
+      placeholder: |
+        - [ ] 1.1 ... (bạn)
+        - [ ] 1.2 ... (Claude)
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
