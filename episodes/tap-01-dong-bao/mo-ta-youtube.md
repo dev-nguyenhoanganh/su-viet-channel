@@ -3,7 +3,7 @@
 **Tiêu đề (chọn 1):**
 1. Vì sao người Việt gọi nhau là "đồng bào"? · Sử Việt #1
 2. Bọc trăm trứng: truyền thuyết hay sử sách ghi? | Sử Việt tập 1
-3. "Đồng bào" nghĩa là gì? Chuyện Con Rồng Cháu Tiên kể lại | Sử Việt tập 1
+3. "Đồng bào" nghĩa là gì? Chuyện Con Rồng Cháu Tiên kể lại | Sử Việt #1
 
 **Mô tả:**
 ```
