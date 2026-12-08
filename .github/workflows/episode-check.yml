@@ -37,6 +37,10 @@ jobs:
               for s in $(grep -o '\[S[0-9][0-9]\]' "${d}kich-ban.md" | tr -d '[]' | sort -u); do
                 grep -q "^| $s " "${d}shot-list.md" || { echo "::error file=${d}shot-list.md::Cảnh $s có trong kịch bản nhưng thiếu trong shot list"; fail=1; }
               done
+              # Chiều ngược lại: mỗi dòng cảnh trong shot list (định dạng "| S## | ...") phải được dùng trong kịch bản
+              for s in $(grep -o '^| S[0-9][0-9] ' "${d}shot-list.md" | tr -d '| ' | sort -u); do
+                grep -q "\[$s\]" "${d}kich-ban.md" || { echo "::error file=${d}kich-ban.md::Cảnh $s có trong shot list nhưng không được dùng trong kịch bản"; fail=1; }
+              done
             fi
           done
           exit $fail

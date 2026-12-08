@@ -17,4 +17,5 @@
 - Không đùa cợt nhân vật được thờ cúng (Hùng Vương, Lạc Long Quân, Âu Cơ, Thánh Gióng...). Hài hước chỉ đặt ở narrator.
 
 ## Hình ảnh
+- `shot-list.md` là bảng Markdown, mỗi cảnh một dòng bắt đầu bằng `| S## |`; kịch bản đánh dấu cảnh bằng `[S##]`. Workflow `episode-check.yml` dựa vào định dạng này để đối chiếu hai chiều.
 - Theo phong cách và hậu tố prompt trong `docs/series-bible.md`. Không áo dài hiện đại, không cung điện/giáp kiểu Trung Quốc cho thời Hùng Vương.
