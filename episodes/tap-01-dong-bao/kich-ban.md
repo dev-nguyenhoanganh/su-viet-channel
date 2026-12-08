@@ -32,9 +32,9 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 
 `[S07]` Và dân thì cần ông thật. Thời ấy, rừng núi và sông biển còn nhiều yêu quái hại người. Lạc Long Quân đi khắp nơi diệt trừ, dạy dân trồng trọt, ăn ở.
 
-`[N:suy nghĩ]` Có một con yêu quái mà ông đánh, đến giờ vẫn để lại dấu vết ngay giữa Hà Nội. Nhưng chuyện đó, mình để dành cho một tập sau.
+`[N:suy nghĩ]` Truyền thuyết còn kể về một con yêu quái ông đánh, gắn với một cái hồ ngay giữa Hà Nội. Nhưng chuyện đó, mình để dành cho một tập sau.
 
-`[S08]` Ở vùng núi cao phương Bắc, có nàng Âu Cơ. Truyền thuyết kể nàng thuộc dòng giống Tiên, xinh đẹp, nghe nói vùng đất phương Nam có nhiều hoa thơm cỏ lạ nên tìm đến.
+`[S08]` Ở vùng núi cao phương Bắc, có nàng Âu Cơ. Truyền thuyết kể nàng thuộc dòng giống Tiên, xinh đẹp, sống giữa núi rừng.
 
 `[S09]` Lạc Long Quân và Âu Cơ gặp nhau. Một người từ biển, một người từ núi. Hai người đem lòng yêu nhau, rồi kết thành vợ chồng, cùng sống trên cạn.
 
@@ -48,9 +48,9 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 ### Hồi 3: Năm mươi con lên núi, năm mươi con xuống biển
 `[S13]` Nhưng Lạc Long Quân vốn quen sống dưới nước. Ông ở trên cạn lâu thì nhớ biển. Một ngày, ông trở về thủy cung, để Âu Cơ một mình nuôi trăm con.
 
-`[S14]` Âu Cơ buồn lắm. Nàng đứng trên núi gọi chồng về.
+`[S14]` Âu Cơ buồn lắm. Nàng đứng trên núi gọi chồng về. Truyền thuyết kể nàng trách, đại ý:
 
-*"Chàng ơi, sao chàng bỏ mẹ con thiếp mà đi, không cùng thiếp nuôi các con?"*
+*Chàng ơi, sao chàng bỏ mẹ con thiếp mà đi, không cùng thiếp nuôi các con?*
 
 `[S15]` Lạc Long Quân trở về. Truyền thuyết kể ông nói với nàng, đại ý thế này:
 
@@ -65,7 +65,7 @@ Người con ấy về sau được gọi là Lạc Long Quân. Nghĩa là: vua 
 ## 4. Sử sách và hiện vật (4:30–5:45)
 `[N:ngạc nhiên]` Khoan đã. Một trăm quả trứng, chuyện này có thật không?
 
-`[S18]` Câu chuyện được chép trong *Lĩnh Nam chích quái*, một tập truyện dân gian được các nho sĩ thời trung đại chép lại và hiệu đính. Rồi nó đi vào bộ sử *Đại Việt sử ký toàn thư*, do sử gia Ngô Sĩ Liên dâng vua năm 1479.
+`[S18]` Câu chuyện được chép trong *Lĩnh Nam chích quái*, một tập truyện dân gian được chép lại thành sách. Rồi nó đi vào bộ sử *Đại Việt sử ký toàn thư*, do sử gia Ngô Sĩ Liên dâng vua năm 1479.
 
 `[S19]` Thú vị là ngay trong bộ sử ấy, người chép ghi Lạc Long Quân lấy con gái Đế Lai, tên là Âu Cơ, "sinh trăm con trai". Rồi chú thêm một dòng nhỏ: dân gian truyền là sinh trăm trứng.
 
