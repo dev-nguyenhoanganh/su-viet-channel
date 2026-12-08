@@ -10,6 +10,7 @@
 
 ## Nhãn AI và pháp lý
 - `mo-ta-youtube.md` của mọi tập phải có dòng "Hình minh hoạ được tạo bằng AI" (Luật AI 134/2025/QH15, Điều 18 NĐ 142/2026/NĐ-CP).
+  - Nguồn (truy cập 1/12/2026, chưa đối chiếu văn bản gốc trên Cổng thông tin pháp luật): [Vietcetera](https://vietcetera.com/amp/vn/luat-ai-co-hieu-luc-can-biet-gi-de-tranh-boc-hoi-2-ty), [Luật Long Phan](https://luatlongphan.vn/?p=90894), [LSVN](https://lsvn.vn/thong-bao-va-gan-nhan-nhan-biet-noi-dung-do-ai-tao-ra-the-nao-a172678.html). `UNVERIFIED` cho tới khi đối chiếu văn bản gốc.
 - Shot list phải có cảnh end screen/đầu video hiển thị nhãn AI.
 - Nhạc: chỉ tự hát hoặc YouTube Audio Library. Ảnh hiện vật: tự minh hoạ lại hoặc giấy phép mở, ghi nguồn.
 
