@@ -1,0 +1,28 @@
+# Media lớn: để trên Google Drive, repo chỉ giữ kịch bản và metadata
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.psd
+*.capcut
+episodes/**/assets/**
+!episodes/**/assets/.gitkeep
+
+# Remotion / Node (nếu dùng)
+node_modules/
+out/
+dist/
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
