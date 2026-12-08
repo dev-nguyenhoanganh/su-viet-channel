@@ -37,3 +37,10 @@ Tài liệu gốc ước lượng 2 tuần/tập. Để rút còn 3 ngày, ta (1
 | 3.5 | Đăng: tiêu đề, mô tả, nguồn, nhãn AI, khai báo khán giả | Bạn | Link video |
 | 3.6 | Cắt Shorts 45–60 giây (phần Mở + 1 đoạn truyền thuyết) | Bạn | Link Shorts |
 | 3.7 | Claude chuẩn bị Day 1 của tập sau | Claude | Thư mục tập kế |
+
+## Nguồn về công cụ
+Tên và hạn mức gói thay đổi thường xuyên. Các nguồn dưới được truy cập ngày 1/12/2026, nên kiểm tra lại khi dùng.
+- Gói Google AI Plus tại Việt Nam (Gemini, Flow, Gemini Notebook): https://gemini.google/vn/subscriptions/?hl=vi
+- Gemini Omni (cảnh động): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/
+- NotebookLM đổi tên thành Gemini Notebook: https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/
+- "Nano Banana" là tên gọi công cụ tạo ảnh trong Gemini app, lấy theo tài liệu kế hoạch kênh. `TBD`: chưa có link chính thức.

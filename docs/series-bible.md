@@ -35,8 +35,10 @@ Minh hoạ 2D nét mềm, bảng màu đất nung, xanh lục, màu đồng; hoa
 
 **Hậu tố prompt chung (dán cuối mọi prompt):**
 ```
-Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era (Dong Son culture, ~500 BC). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, {ERA}. Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
 ```
+
+**`{ERA}` theo tập:** Tập 1–9 dùng `Hung King era, Van Lang (Dong Son culture)`. Tập 10 dùng `Au Lac kingdom under An Duong Vuong, Co Loa citadel (late Dong Son culture, ~3rd century BC)`. Mỗi tập ghi rõ `{ERA}` ở đầu `shot-list.md`.
 
 **Tránh:** áo dài hiện đại, cung điện/mũ áo triều đại sau, giáp kiểu phim cổ trang Trung Quốc.
 
