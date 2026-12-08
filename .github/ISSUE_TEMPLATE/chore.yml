@@ -1,0 +1,41 @@
+
+name: Bảo trì (chore)
+description: Công việc phụ trợ, bảo trì, dọn dẹp repository
+title: "[Chore]: "
+labels:
+  - triage
+assignees:
+  - dev-nguyenhoanganh
+
+body:
+  # Giới thiệu
+  - type: markdown
+    attributes:
+      value: |
+        Dùng template này cho công việc bảo trì không thuộc các loại khác:
+        cấu hình repository, `.gitignore`, template, dọn file thừa...
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả công việc
+      description: Cần làm gì?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Lý do
+      description: Vì sao cần làm việc này?
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Danh sách công việc
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+

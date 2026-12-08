@@ -1,0 +1,53 @@
+name: Sửa nội dung (fix)
+description: Sai sử, sai niên đại, sai chính tả, lỗi hình hoặc lỗi video đã có
+title: "[Fix]: "
+labels:
+  - bug
+  - triage
+assignees:
+  - dev-nguyenhoanganh
+
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Vị trí
+      description: File và đoạn/cảnh, hoặc mốc thời gian trong video.
+      placeholder: "episodes/tap-01-dong-bao/kich-ban.md, phần 4 / video 4:52"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vấn đề
+      description: Đang ghi gì, sai ở đâu?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Nguồn / bằng chứng
+      description: Nguồn cho thông tin đúng, kèm URL và ngày truy cập.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: published
+    attributes:
+      label: Video đã đăng chưa?
+      options:
+        - Chưa đăng (chỉ sửa file)
+        - Đã đăng (cần ghim bình luận đính chính / sửa mô tả)
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
