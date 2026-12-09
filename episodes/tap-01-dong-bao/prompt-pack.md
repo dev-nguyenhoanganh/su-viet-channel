@@ -107,7 +107,7 @@ A young Hung King with a tall feathered headdress holding a ceremonial bronze ax
 ## S18 (G + A)
 Sách cổ chữ Hán, tiêu đề "Lĩnh Nam chích quái", "Đại Việt sử ký toàn thư 1479"
 ```
-An old hand-bound Vietnamese bookwith blank aged paper pages, candlelight, no readable text. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, warm light, 16:9. Object study only, no people, no buildings. NO text.
+An old hand-bound Vietnamese book with blank aged paper pages, candlelight, no readable text. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, warm light, 16:9. Object study only, no people, no buildings. NO text.
 ```
 
 ## S20 (A)
