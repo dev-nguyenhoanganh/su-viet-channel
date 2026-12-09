@@ -2,7 +2,7 @@
 
 Prompt đã ghép sẵn hậu tố phong cách và `{ERA}`. Dán nguyên khối vào Gemini; cảnh có nhân vật thì **đính kèm model sheet**. Lưu file theo mã cảnh (`S06.png`) vào thư mục Drive của tập, rồi ghi link vào `assets.md`.
 
-Cảnh S23–S26 (phần Hôm nay, Kết) dùng hậu tố **thời hiện đại**, không dùng `{ERA}` cổ.
+Cảnh hiện vật S18, S20 dùng hậu tố **vật thể** (không người, không nhà). Cảnh S23–S26 (phần Hôm nay, Kết) dùng hậu tố **thời hiện đại**, không dùng `{ERA}` cổ.
 
 S18: ảnh AI chỉ là cuốn sách cổ không chữ; tên sách chèn bằng đồ hoạ khi dựng.
 
@@ -107,13 +107,13 @@ A young Hung King with a tall feathered headdress holding a ceremonial bronze ax
 ## S18 (G + A)
 Sách cổ chữ Hán, tiêu đề "Lĩnh Nam chích quái", "Đại Việt sử ký toàn thư 1479"
 ```
-An old hand-bound Vietnamese book with Han characters on aged paper, candlelight, no readable text. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+An old hand-bound Vietnamese bookwith blank aged paper pages, candlelight, no readable text. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, warm light, 16:9. Object study only, no people, no buildings. NO text.
 ```
 
 ## S20 (A)
 Trống đồng Đông Sơn trong tủ bảo tàng
 ```
-Illustration of a Dong Son bronze drum on display, museum lighting, accurate shape (flat tympanum, flared body). Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+Illustration of a Dong Son bronze drum on display, museum lighting, accurate shape (flat tympanum, flared body). Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, warm light, 16:9. Object study only, no people, no buildings. NO text.
 ```
 
 ## S22 (A)
