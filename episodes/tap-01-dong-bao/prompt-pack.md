@@ -2,6 +2,10 @@
 
 Prompt đã ghép sẵn hậu tố phong cách và `{ERA}`. Dán nguyên khối vào Gemini; cảnh có nhân vật thì **đính kèm model sheet**. Lưu file theo mã cảnh (`S06.png`) vào thư mục Drive của tập, rồi ghi link vào `assets.md`.
 
+Cảnh S23–S26 (phần Hôm nay, Kết) dùng hậu tố **thời hiện đại**, không dùng `{ERA}` cổ.
+
+S18: ảnh AI chỉ là cuốn sách cổ không chữ; tên sách chèn bằng đồ hoạ khi dựng.
+
 Cảnh loại G (đồ hoạ thuần: S01, S19, S21, S27) không cần prompt AI.
 
 ## S02 (M)
@@ -121,25 +125,25 @@ Top-down view of a bronze drum tympanum: central many-rayed star, rings of flyin
 ## S23 (A)
 Người Việt hiện đại nhiều vùng miền đứng cạnh nhau
 ```
-Diverse modern Vietnamese people of different ages and regions standing together, warm community feeling, same illustration style. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+Diverse modern Vietnamese people of different ages and regions standing together, warm community feeling, same illustration style. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns as decorative border, warm light, 16:9. Setting: present-day Vietnam. Modern everyday clothing. NO text.
 ```
 
 ## S24 (A)
 Đền Hùng, lễ hội Giỗ Tổ
 ```
-Illustration of a temple on a forested hill with festival crowds and incense smoke, spring. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+Illustration of a temple on a forested hill with festival crowds and incense smoke, spring. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns as decorative border, warm light, 16:9. Setting: present-day Vietnam. Modern everyday clothing. NO text.
 ```
 
 ## S25 (A)
 Bà kể chuyện cho cháu nghe
 ```
-A grandmother telling a story to a small child in a modern Vietnamese home, cozy evening light. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+A grandmother telling a story to a small child in a modern Vietnamese home, cozy evening light. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns as decorative border, warm light, 16:9. Setting: present-day Vietnam. Modern everyday clothing. NO text.
 ```
 
 ## S26 (N + A)
 Narrator cười, góc phải hiện ảnh bánh chưng teaser
 ```
-Square banh chung wrapped in dong leaves tied with bamboo strings on a Tet table. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns (sun star with rays, flying egrets) as decorative border, warm light, 16:9. Setting: ancient Vietnam, Hung King era, Van Lang (Dong Son culture). Clothing: loincloths, simple wrap skirts, feathered headdresses. Architecture: stilt houses with boat-shaped curved roofs. NO modern ao dai, NO Chinese imperial palaces, NO Chinese armor, NO dragons in Chinese style with long whiskers unless specified, NO text.
+Square banh chung wrapped in dong leaves tied with bamboo strings on a Tet table. Soft 2D storybook illustration, gentle linework, palette of terracotta, jade green and bronze, subtle Dong Son bronze drum patterns as decorative border, warm light, 16:9. Setting: present-day Vietnam. Modern everyday clothing. NO text.
 ```
 
 ## Bước một lần: model sheet nhân vật

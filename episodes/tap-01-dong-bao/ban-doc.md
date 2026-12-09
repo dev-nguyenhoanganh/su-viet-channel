@@ -1,5 +1,7 @@
 # Bản đọc Tập 1: thu giọng (Day 2)
 
+> **TBD trước khi thu:** thay `[tên]` ở Take 1 bằng tên narrator đã chốt.
+
 Bản sạch từ `kich-ban.md`, đã bỏ mã cảnh. Thu **6 take**, mỗi phần một file (`take-1.wav` … `take-6.wav`), để dễ thu lại phần lỗi.
 
 Mẹo thu: phòng kín, micro cách miệng ~15 cm, để 2 giây im lặng đầu mỗi take (để Audacity lấy mẫu ồn). Đọc chậm, nghỉ 1 nhịp giữa các đoạn.
