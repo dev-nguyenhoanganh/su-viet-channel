@@ -71,7 +71,7 @@ Ký hiệu loại: A = ảnh tĩnh + Ken Burns (zoom 100→110%, 4–8 giây), M
 ## Lớp phủ bắt buộc
 - 0:00–0:05: chữ nhỏ góc dưới "Hình minh hoạ được tạo bằng AI".
 - S19: trích Hán văn + nguồn "Đại Việt sử ký toàn thư, Ngoại kỷ q.1" ở góc màn hình.
-- Phụ đề `phu-de.srt`: chữ trắng viền đen, cỡ ~5% chiều cao khung, cách đáy 8%.
+- Phụ đề `phu-de.srt` (làm ở Day 2, bước 2.8; lưu trên Drive): chữ trắng viền đen, cỡ ~5% chiều cao khung, cách đáy 8%.
 
 ## Âm thanh
 - Giọng: −6 dB đỉnh. Nhạc nền YouTube Audio Library: −24 đến −28 dB khi có lời, tăng lên −18 dB ở khoảng nghỉ giữa các phần.

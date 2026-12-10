@@ -19,4 +19,8 @@ Kiểm tra: thu nhỏ còn 160 px chiều ngang vẫn đọc được chữ và 
 | Twist sử sách | Take 4, đoạn "Thú vị là ngay trong bộ sử ấy…" đến "…đâu là lời kể" + S19 | ~15 giây |
 | Kêu gọi | Chữ "Xem đầy đủ: link ở bình luận ghim" | ~3 giây |
 
+Lớp phủ bắt buộc: chữ nhỏ "Hình minh hoạ được tạo bằng AI" suốt cả Shorts (góc trên, ~3% chiều cao).
+
+Đoạn "Twist sử sách": nếu thiếu ngữ cảnh, thêm câu trước đó ("…đi vào bộ sử Đại Việt sử ký toàn thư năm 1479") và cảnh S18, rồi bấm giờ lại.
+
 Cắt khung 9:16 từ ảnh 16:9: giữ chủ thể ở giữa, narrator đặt dưới. Tiêu đề Shorts: `Vì sao người Việt gọi nhau là "đồng bào"? #shorts`. Mô tả: dòng nhãn AI + link video dài.
