@@ -26,3 +26,7 @@ Thumbs.db
 !.env.example
 *.pem
 *.key
+
+# Python
+__pycache__/
+*.pyc

@@ -30,7 +30,7 @@ Tài liệu gốc ước lượng 2 tuần/tập. Để rút còn 3 ngày, ta (1
 ## Day 3: Hậu kỳ + đăng
 | # | Việc | Ai làm | Đầu ra |
 |---|---|---|---|
-| 3.1 | Dựng theo shot list (CapCut free hoặc Remotion), narrator nhép miệng | Bạn (+ Claude Code nếu Remotion) | Bản dựng 1 |
+| 3.1 | Chạy `tools/auto-edit` để có bản nháp tự động, rồi chỉnh trong CapCut free hoặc DaVinci Resolve; narrator nhép miệng đã có sẵn | Bạn (+ Claude Code nếu Remotion) | Bản dựng 1 |
 | 3.2 | Nhạc nền thư viện YouTube, dòng nhãn AI ở đầu video, phụ đề | Bạn | Bản dựng 2 |
 | 3.3 | **Cổng duyệt 2:** xem toàn bộ, soi biểu tượng Pro của CapCut trước khi xuất | Bạn | `final.mp4` |
 | 3.4 | Thumbnail | Bạn (prompt từ Claude) | `thumbnail.png` |
